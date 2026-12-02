@@ -24,6 +24,22 @@ MSc Data Science & AI graduate from The Hang Seng University of Hong Kong. Curre
 
 ---
 
+### 🔀 Open Source PRs
+
+<!-- PR-STATS:START -->
+**Pull requests** · Authored: 5 · Reviewed: 32
+
+| Status | PR | Title |
+|---|---|---|
+| merged | [HKUDS/DeepTutor#2977](https://github.com/HKUDS/DeepTutor/pull/2977) | fix(web): keep glass composer surface opaque over tucked tray |
+| merged | [ac12644/langgraph-starter-kit#1](https://github.com/ac12644/langgraph-starter-kit/pull/1) | feat: add DeepSeek as an LLM provider |
+| merged | [ac12644/langgraph-starter-kit#5](https://github.com/ac12644/langgraph-starter-kit/pull/5) | feat: add EMBEDDINGS_PROVIDER to decouple chat and embeddings |
+| closed | [HKUDS/DeepTutor#2783](https://github.com/HKUDS/DeepTutor/pull/2783) | fix(web): reduce composer typing lag on long chats |
+| closed | [langchain-ai/deepagents#5995](https://github.com/langchain-ai/deepagents/pull/5995) | fix(sdk): normalize line endings in state and store edits |
+<!-- PR-STATS:END -->
+
+---
+
 ### 🎓 Education
 
 * **Master of Science in Data Science and Artificial Intelligence** — [The Hang Seng University of Hong Kong](https://www.hsu.edu.hk/)

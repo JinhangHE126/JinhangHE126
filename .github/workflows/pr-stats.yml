@@ -1,0 +1,33 @@
+name: Update PR stats
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh PR stats in READMEs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: JinhangHE126
+        run: python3 scripts/update_pr_stats.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.zh-CN.md
+          if git diff --cached --quiet; then
+            echo "No PR stats changes."
+            exit 0
+          fi
+          git commit -m "chore: update PR stats"
+          git push
