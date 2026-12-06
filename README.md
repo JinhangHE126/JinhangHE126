@@ -27,7 +27,7 @@ MSc Data Science & AI graduate from The Hang Seng University of Hong Kong. Curre
 ### 🔀 Open Source PRs
 
 <!-- PR-STATS:START -->
-**Pull requests** · Authored: 5 · Reviewed: 32
+**Pull requests** · Authored: 5 · Reviewed: 35
 
 | Status | PR | Title |
 |---|---|---|
