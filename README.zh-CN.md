@@ -27,7 +27,7 @@
 ### 🔀 开源 PR
 
 <!-- PR-STATS:START -->
-**Pull requests** · 提交：7 · 评审：42
+**Pull requests** · 提交：7 · 评审：47
 
 | 状态 | PR | 标题 |
 |---|---|---|
