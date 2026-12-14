@@ -27,7 +27,7 @@
 ### 🔀 开源 PR
 
 <!-- PR-STATS:START -->
-**Pull requests** · 提交：7 · 评审：47
+**Pull requests** · 提交：9 · 评审：47
 
 | 状态 | PR | 标题 |
 |---|---|---|
@@ -36,6 +36,8 @@
 | merged | [HKUDS/DeepTutor#3420](https://github.com/HKUDS/DeepTutor/pull/3420) | feat(companion): persist per-user companion identity and persona |
 | merged | [ac12644/langgraph-starter-kit#1](https://github.com/ac12644/langgraph-starter-kit/pull/1) | feat: add DeepSeek as an LLM provider |
 | merged | [ac12644/langgraph-starter-kit#5](https://github.com/ac12644/langgraph-starter-kit/pull/5) | feat: add EMBEDDINGS_PROVIDER to decouple chat and embeddings |
+| open | [HKUDS/DeepTutor#3556](https://github.com/HKUDS/DeepTutor/pull/3556) | feat(companion): resolve companion sessions and run on-demand chat turns |
+| open | [HKUDS/DeepTutor#3567](https://github.com/HKUDS/DeepTutor/pull/3567) | feat(companion): run proactive turns through the owner's partner runner |
 | closed | [HKUDS/DeepTutor#2783](https://github.com/HKUDS/DeepTutor/pull/2783) | fix(web): reduce composer typing lag on long chats |
 | closed | [langchain-ai/deepagents#5995](https://github.com/langchain-ai/deepagents/pull/5995) | fix(sdk): normalize line endings in state and store edits |
 <!-- PR-STATS:END -->
