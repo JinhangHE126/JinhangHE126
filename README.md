@@ -36,10 +36,10 @@ MSc Data Science & AI graduate from The Hang Seng University of Hong Kong. Curre
 | merged | [HKUDS/DeepTutor#3420](https://github.com/HKUDS/DeepTutor/pull/3420) | feat(companion): persist per-user companion identity and persona |
 | merged | [HKUDS/DeepTutor#3556](https://github.com/HKUDS/DeepTutor/pull/3556) | feat(companion): resolve companion sessions and run on-demand chat turns |
 | merged | [HKUDS/DeepTutor#3567](https://github.com/HKUDS/DeepTutor/pull/3567) | feat(companion): run proactive turns through the owner's partner runner |
+| merged | [HKUDS/DeepTutor#3602](https://github.com/HKUDS/DeepTutor/pull/3602) | feat(companion): serve companion endpoints and first-visit greeting |
+| merged | [HKUDS/DeepTutor#3662](https://github.com/HKUDS/DeepTutor/pull/3662) | feat(companion): add companion web page with persona picker, chat and settings |
 | merged | [ac12644/langgraph-starter-kit#1](https://github.com/ac12644/langgraph-starter-kit/pull/1) | feat: add DeepSeek as an LLM provider |
 | merged | [ac12644/langgraph-starter-kit#5](https://github.com/ac12644/langgraph-starter-kit/pull/5) | feat: add EMBEDDINGS_PROVIDER to decouple chat and embeddings |
-| open | [HKUDS/DeepTutor#3602](https://github.com/HKUDS/DeepTutor/pull/3602) | feat(companion): serve companion endpoints and first-visit greeting |
-| open | [HKUDS/DeepTutor#3662](https://github.com/HKUDS/DeepTutor/pull/3662) | feat(companion): add companion web page with persona picker, chat and settings |
 | open | [HKUDS/DeepTutor#3887](https://github.com/HKUDS/DeepTutor/pull/3887) | feat(companion): carry and query proactive learning events |
 | closed | [HKUDS/DeepTutor#2783](https://github.com/HKUDS/DeepTutor/pull/2783) | fix(web): reduce composer typing lag on long chats |
 | closed | [langchain-ai/deepagents#5995](https://github.com/langchain-ai/deepagents/pull/5995) | fix(sdk): normalize line endings in state and store edits |
