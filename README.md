@@ -27,7 +27,7 @@ MSc Data Science & AI graduate from The Hang Seng University of Hong Kong. Curre
 ### 🔀 Open Source PRs
 
 <!-- PR-STATS:START -->
-**Pull requests** · Authored: 13 · Reviewed: 52
+**Pull requests** · Authored: 14 · Reviewed: 52
 
 | Status | PR | Title |
 |---|---|---|
@@ -38,6 +38,7 @@ MSc Data Science & AI graduate from The Hang Seng University of Hong Kong. Curre
 | merged | [HKUDS/DeepTutor#3567](https://github.com/HKUDS/DeepTutor/pull/3567) | feat(companion): run proactive turns through the owner's partner runner |
 | merged | [HKUDS/DeepTutor#3602](https://github.com/HKUDS/DeepTutor/pull/3602) | feat(companion): serve companion endpoints and first-visit greeting |
 | merged | [HKUDS/DeepTutor#3662](https://github.com/HKUDS/DeepTutor/pull/3662) | feat(companion): add companion web page with persona picker, chat and settings |
+| merged | [HKUDS/DeepTutor#3985](https://github.com/HKUDS/DeepTutor/pull/3985) | ci(architecture): gate layered imports with a shrinking baseline |
 | merged | [ac12644/langgraph-starter-kit#1](https://github.com/ac12644/langgraph-starter-kit/pull/1) | feat: add DeepSeek as an LLM provider |
 | merged | [ac12644/langgraph-starter-kit#5](https://github.com/ac12644/langgraph-starter-kit/pull/5) | feat: add EMBEDDINGS_PROVIDER to decouple chat and embeddings |
 | open | [HKUDS/DeepTutor#3887](https://github.com/HKUDS/DeepTutor/pull/3887) | feat(companion): carry and query proactive learning events |
